@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Matemática</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Calculadora de Funciones</h1>
+        <div class="subtitle">Herramientas matemáticas básicas</div>
+    </header>
+
+    <main class="calculator-grid">
+        <div class="calc-card">
+            <h3>Valor de PI</h3>
+            <form id="pi-form">
+                <button type="submit" class="action-btn">Ver PI</button>
+            </form>
+            <div id="pi-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Valor Absoluto</h3>
+            <form id="abs-form">
+                <input type="number" id="abs-input" placeholder="Número" required>
+                <button type="submit" class="action-btn">Calcular</button>
+            </form>
+            <div id="abs-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Redondeo Normal</h3>
+            <form id="round-form">
+                <input type="number" id="round-input" placeholder="Decimal" step="0.1" required>
+                <button type="submit" class="action-btn">Redondear</button>
+            </form>
+            <div id="round-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Redondeo Superior</h3>
+            <form id="ceil-form">
+                <input type="number" id="ceil-input" placeholder="Decimal" step="0.1" required>
+                <button type="submit" class="action-btn">Hacia Arriba</button>
+            </form>
+            <div id="ceil-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Redondeo Inferior</h3>
+            <form id="floor-form">
+                <input type="number" id="floor-input" placeholder="Decimal" step="0.1" required>
+                <button type="submit" class="action-btn">Hacia Abajo</button>
+            </form>
+            <div id="floor-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Número Aleatorio</h3>
+            <form id="random-form">
+                <button type="submit" class="action-btn">Generar</button>
+            </form>
+            <div id="random-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Potencia</h3>
+            <form id="pow-form">
+                <div class="input-group">
+                    <input type="number" id="pow-base" placeholder="Base" required>
+                    <input type="number" id="pow-exponent" placeholder="Exponente" required>
+                </div>
+                <button type="submit" class="action-btn">Elevar</button>
+            </form>
+            <div id="pow-result" class="output"></div>
+        </div>
+
+        <div class="calc-card">
+            <h3>Raíz Cuadrada</h3>
+            <form id="sqrt-form">
+                <input type="number" id="sqrt-input" placeholder="Número" min="0" required>
+                <button type="submit" class="action-btn">Calcular √</button>
+            </form>
+            <div id="sqrt-result" class="output"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
